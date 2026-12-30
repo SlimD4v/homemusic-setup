@@ -1,0 +1,4 @@
+{
+ "data": "{\"version\": \"1.1.0\", \"date\": \"2026-12-30\", \"payload\": \"payload-1.1.0.zip\", \"sha256\": \"3b06aa680a8c267dceb449582f7f4d07521a313d56d5c59bbf1bae4df91fc91e\", \"notes\": [\"Обновления прямо из плеера\", \"Плеер не застревает на заблокированных источниках\"]}",
+ "sig": "j8/iNPyatFbNsuVg9AZ10FiWOMiMPS3LGI1k33kbt5OfkGhaAQ090fgoa2JyX2ua2fdQP7d1SFrBo6C8pPG8DA=="
+}
