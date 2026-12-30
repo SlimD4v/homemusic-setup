@@ -1,4 +1,4 @@
 {
- "data": "{\"version\": \"1.8.0\", \"date\": \"2026-12-30\", \"payload\": \"payload-1.8.0.zip\", \"sha256\": \"d002ce6824721f69ce97bfff579ba8f7e364af643c79971f44dc0898eef9575f\", \"notes\": [\"Ассистент делает популярные версии треков: slowed + reverb, nightcore, sped up, 8D, bass boosted, lo-fi и другие. Напиши, например, «сделай slowed reverb из последнего трека»\", \"Можно подобрать под себя: «замедли до 0.7 с сильным ревербом», «бас помощнее и только до 2 минут»\", \"Каждая версия сохраняется отдельным треком, оригинал остаётся\"]}",
- "sig": "Ue3uyEtU/LQpLumZE/tk++kZXMusZyMJubT4Jwlb69cs5dNNIxbXwgYe/xCrUfRa/v7e2X7Iyz1XBn0btmu8Cw=="
+ "data": "{\"version\": \"1.9.0\", \"date\": \"2026-12-30\", \"payload\": \"payload-1.9.0.zip\", \"sha256\": \"aa0a7b50345d0809946ba66ff0a5bb17407c05e4ab014c8f3bb4e557e8f30e3f\", \"notes\": [\"Эквалайзер прямо в плеере: кнопка с ползунками рядом с громкостью\", \"22 готовых пресета: больше баса, рок, фонк, хип-хоп, голос, наушники, тихая громкость и другие\", \"Режим «Свой»: 10 ползунков, любой пресет можно перенести туда и докрутить под себя\"]}",
+ "sig": "r6IMj6stJnoYWoaYrEQ6pcYFgOUgPLfUpyeN3feJcmsT1tAjC2VFR5GtNdH5Y6WwnN3bEzLeVl0/MWTkmwSDCA=="
 }
