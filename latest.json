@@ -1,4 +1,4 @@
 {
- "data": "{\"version\": \"1.6.2\", \"date\": \"2026-12-30\", \"payload\": \"payload-1.6.2.zip\", \"sha256\": \"d9f28fc3ab787d7adedde5cef0364095afad0c9f2aaf919c4d651153a6f8a75b\", \"notes\": [\"Новые клавиши: Ctrl+Home включает следующий трек, Alt+Home предыдущий. Работают из любой программы, пока плеер открыт\"]}",
- "sig": "ChJouXKWBIBohyoCdFj8xxAvl9NrkIWFZLpgKI9SAs/AZaUaecrBJwR5QDcsgo8tTiqvfw1xJFzYBcXkNpBjBw=="
+ "data": "{\"version\": \"1.7.0\", \"date\": \"2026-12-30\", \"payload\": \"payload-1.7.0.zip\", \"sha256\": \"ae292a09403ebae75463ba1b6c8daeeeb64a89691f05c70454d3cf18be52d056\", \"notes\": [\"Ассистент умеет редактировать треки: напиши «обрежь трек до 3:00 и сохрани в понравившиеся», и он сделает новую версию, оригинал останется\", \"Ещё можно вырезать кусок из середины, добавить затухание, изменить скорость и громкость\", \"Ассистент знает, что ты слушал недавно, и понимает «этот трек»\"]}",
+ "sig": "2LkrJkiqOjwbZ2OJ2iBUftesMe77s0Zr0xHo2z+BBjtcg3TUiPnCxYNoXSSPMcyywlUReOjaAKaLrsd0lc0KBg=="
 }
