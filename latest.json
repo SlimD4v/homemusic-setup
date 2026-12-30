@@ -1,4 +1,4 @@
 {
- "data": "{\"version\": \"1.2.0\", \"date\": \"2026-12-30\", \"payload\": \"payload-1.2.0.zip\", \"sha256\": \"dc7aaa20f693f99d484469d7e671fafd26c0592383795b395c7939ae2ff9b829\", \"notes\": [\"Умный подбор: нейросеть на вашей видеокарте NVIDIA слушает треки и подбирает похожие. Включается во вкладке «Ещё»\"]}",
- "sig": "dw3ND4cN93U5YWPQVIOXK6F/VgWy4sD9ZW1sPdw+jLqSlb2MoU2nwMSgQeJTY97eBk5Eg8hQePFcwu46hXeJBw=="
+ "data": "{\"version\": \"1.3.0\", \"date\": \"2026-12-30\", \"payload\": \"payload-1.3.0.zip\", \"sha256\": \"1e4cab4184dbe831a9f24e5079134e6273a4fc6a0036e8fb787bdda25d5b8311\", \"notes\": [\"Ассистент: вставьте ключ во вкладке «Ещё» → «Ассистент», и он будет искать, скачивать и собирать плейлисты по просьбе\"]}",
+ "sig": "+RLNhO12j49oeJwNLL9QphuWgX7GiQQQCbPHF+6KObdQuhMJ8CVT5ubHOOlbxKnobEBtySGwjV+lNDehwcQyCQ=="
 }
