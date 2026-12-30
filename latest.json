@@ -1,4 +1,4 @@
 {
- "data": "{\"version\": \"1.6.1\", \"date\": \"2026-12-30\", \"payload\": \"payload-1.6.1.zip\", \"sha256\": \"06a0fc3499316bf7abe083607fec5eb92484642b429f26b2d25d575c7bbebfc7\", \"notes\": [\"Совместные треки больше не превращаются в превью на 30 секунд: плеер узнаёт файл, даже если в нём подписаны все исполнители\", \"Треки, для которых раньше запомнилось превью, ищутся заново\"]}",
- "sig": "VvI5hObj0XjGUUH7jX7r7rvac1y3iSPaHhxLoF9aOChvk5HbkqhstBEhwzzl0aW559frtxGqnUlCt3QH3FyNDg=="
+ "data": "{\"version\": \"1.6.2\", \"date\": \"2026-12-30\", \"payload\": \"payload-1.6.2.zip\", \"sha256\": \"d9f28fc3ab787d7adedde5cef0364095afad0c9f2aaf919c4d651153a6f8a75b\", \"notes\": [\"Новые клавиши: Ctrl+Home включает следующий трек, Alt+Home предыдущий. Работают из любой программы, пока плеер открыт\"]}",
+ "sig": "ChJouXKWBIBohyoCdFj8xxAvl9NrkIWFZLpgKI9SAs/AZaUaecrBJwR5QDcsgo8tTiqvfw1xJFzYBcXkNpBjBw=="
 }
