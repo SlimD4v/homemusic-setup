@@ -1,4 +1,4 @@
 {
- "data": "{\"version\": \"1.5.1\", \"date\": \"2026-12-30\", \"payload\": \"payload-1.5.1.zip\", \"sha256\": \"f9cad3679860c323574dbc35bc8d4442259a2b46567e1c6e2ecbdf656df59039\", \"notes\": [\"Умный подбор освобождает видеопамять полностью: раньше после работы оставалось занято 1,5 ГБ\"]}",
- "sig": "dtp+yPlX+YK6VI8vznkoLhUBzC6oP7Aar2I7J10XmH6xgxH7uqpfqx/20PLKkoiD4aDZ/AVDJkP2KTpB/XliDw=="
+ "data": "{\"version\": \"1.5.2\", \"date\": \"2026-12-30\", \"payload\": \"payload-1.5.2.zip\", \"sha256\": \"3c5f65ad285d8fc4faf0d62da30000494e84f084bab57431af8765cb469fb6f4\", \"notes\": [\"«Моя волна» и «Микс дня» работают сразу после импорта из Яндекс Музыки, даже если треки не скачаны\", \"Вместо «Неизвестная ошибка» волна пишет настоящую причину\"]}",
+ "sig": "+16Qi1mmQHiQsaoSIN4jg3y9qJNS06GT+o7Kv5dPpoDfQyvOZzmN0LyZpZ7UuBwDKwTDhVS+94H1siY2dUybAw=="
 }
