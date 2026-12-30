@@ -1,4 +1,4 @@
 {
- "data": "{\"version\": \"1.5.0\", \"date\": \"2026-12-30\", \"payload\": \"payload-1.5.0.zip\", \"sha256\": \"317412dc419ab1d92cdc2791ad136fa7e655a84ae7426047f1cd94e40e805848\", \"notes\": [\"Закрыл окно: плеер полностью выгружается из памяти, в фоне ничего не остаётся\", \"Нагрузка на процессор на главной меньше в несколько раз\", \"Сервер для YouTube запускается, только когда нужен YouTube\", \"Умный подбор быстрее освобождает видеопамять и уступает процессор играм\"]}",
- "sig": "pb5DVyqyclKmG5cpJ1UuRoe73hEHY+JNv2/rLhCbSQ2FBnPSCXYI8YXra+43ky/Zd93e4rEn0ZSJ1seENqGkCg=="
+ "data": "{\"version\": \"1.5.1\", \"date\": \"2026-12-30\", \"payload\": \"payload-1.5.1.zip\", \"sha256\": \"f9cad3679860c323574dbc35bc8d4442259a2b46567e1c6e2ecbdf656df59039\", \"notes\": [\"Умный подбор освобождает видеопамять полностью: раньше после работы оставалось занято 1,5 ГБ\"]}",
+ "sig": "dtp+yPlX+YK6VI8vznkoLhUBzC6oP7Aar2I7J10XmH6xgxH7uqpfqx/20PLKkoiD4aDZ/AVDJkP2KTpB/XliDw=="
 }
