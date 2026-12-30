@@ -1,4 +1,4 @@
 {
- "data": "{\"version\": \"1.3.0\", \"date\": \"2026-12-30\", \"payload\": \"payload-1.3.0.zip\", \"sha256\": \"1e4cab4184dbe831a9f24e5079134e6273a4fc6a0036e8fb787bdda25d5b8311\", \"notes\": [\"Ассистент: вставьте ключ во вкладке «Ещё» → «Ассистент», и он будет искать, скачивать и собирать плейлисты по просьбе\"]}",
- "sig": "+RLNhO12j49oeJwNLL9QphuWgX7GiQQQCbPHF+6KObdQuhMJ8CVT5ubHOOlbxKnobEBtySGwjV+lNDehwcQyCQ=="
+ "data": "{\"version\": \"1.3.2\", \"date\": \"2026-12-30\", \"payload\": \"payload-1.3.2.zip\", \"sha256\": \"5c1e2cc3b46eb0e1312b7911034c28ad1757d9fd7a8b32bdf6353dcd1967cee4\", \"notes\": [\"Установка и обновления работают без VPN: если серверы Python недоступны, файлы берутся с зеркал\", \"Реже включается превью на 30 секунд: источники, которые не ответили, плеер спрашивает ещё раз\"]}",
+ "sig": "DcgGS6pZgXlH/q2jhPDiWnAunbQyrSt42pGc9s9fFpXNaGA+/3r7Wo+K54t2Voj2pMS6aBvAPFs3n383uJcKAA=="
 }
